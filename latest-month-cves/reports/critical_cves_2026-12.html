@@ -23,12 +23,237 @@
 </head>
 <body><main>
   <div class="top"><div><h1>Critical CVEs — 2026-12</h1>
-  <p class="muted">713 Critical / 10094 total CVEs · Generated 2026-12-12 00:34 UTC</p></div>
+  <p class="muted">729 Critical / 10273 total CVEs · Generated 2026-12-12 23:09 UTC</p></div>
   <input id="search" type="search" placeholder="Search CVE or description" aria-label="Search CVEs"></div>
   <div class="info">Source: NIST NVD CVE API. Entries are filtered by the selected CVSS metric's <b>CRITICAL</b> severity.
   Affected versions are NVD CPE applicability conditions (which may include additional AND constraints), not vendor-confirmed fixed versions.
   SAPIs and solutions may require vendor advisory verification. Data and severity can change after publication.</div>
   <section id="results">
+        <article class="card" data-search="cve-2026-150703 the postiz support bot serves the postiz community server on discord. its administrator commands, its web configuration panel and its billing commands decided who may use them only by asking whether the person held the administrator permission in the server where the command was run. the bot did not check which server that was, registered its commands in every server it joined, kept one set of settings for all of them, and did not leave servers other than the postiz one. anyone who held the administrator permission in another server the bot had joined could therefore use every administrator function: change the bot&#x27;s integrations and settings, add themselves to the billing dashboard&#x27;s allowed users, and use the billing commands that refund payments and cancel or change subscriptions of postiz customers. discord applications can be added to any server by anyone unless the application&#x27;s owner turns off public installation, which is the default for a new application.">
+          <div class="headline"><h2>CVE-2026-150703</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150703" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">The Postiz support bot serves the Postiz community server on Discord. Its administrator commands, its web configuration panel and its billing commands decided who may use them only by asking whether the person held the Administrator permission in the server where the command was run. The bot did not check which server…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150428 a vulnerability has been found in adslr hv mb4p up to 20261112. the affected element is an unknown function of the file /var/html/webserver of the component firmware upload handler. such manipulation leads to os command injection. the attack may be launched remotely. the vendor was contacted early about this disclosure but did not respond in any way.">
+          <div class="headline"><h2>CVE-2026-150428</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150428" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early about this…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-144982 improper certificate validation vulnerability in elixir-mint mint allows a network attacker to impersonate any host to a client whose trust store contains an end-entity certificate, and read and modify its traffic. mint installs a default partial_chain handler that returns as the trusted anchor any certificate in the server&#x27;s chain whose public key matches a certificate in the trust store. when that certificate is the server&#x27;s own end-entity certificate, otp validates an empty path from it and doesn&#x27;t check the hostname. a client that trusts an end-entity certificate, for example to pin one server, therefore accepts that server for every hostname, as long as the server sends its issuer&#x27;s certificate after it. the holder of that certificate&#x27;s key can also sign a new certificate for any hostname with it and send the new certificate followed by the trusted one, which the handler then returns as the anchor. this issue affects mint: from 0.1.0 before 1.12.0.">
+          <div class="headline"><h2>CVE-2026-144982</h2><span class="pill">CRITICAL · 9.1</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144982" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to impersonate any host to a client whose trust store contains an end-entity certificate, and read and modify its traffic. Mint installs a default partial_chain handler that returns as the trusted anchor any certificate in the…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-7HWX-R6JM-PWGW</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: None</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-130877 a flaw was found in external-secrets-operator. this issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. an attacker can use this intercepted credential to access sensitive cluster data and obtain full cluster administrator privileges.">
+          <div class="headline"><h2>CVE-2026-130877</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130877" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An attacker can use this…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150684 incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted ca-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or call /internal/sql during startup to gain unrestricted server control.">
+          <div class="headline"><h2>CVE-2026-150684</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150684" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or call /internal/sql…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-9M5M-CR24-M367</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150683 incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted tls certificate holders to impersonate other users by supplying x-incus-forwarded-* headers on forwarded cluster requests. attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access.">
+          <div class="headline"><h2>CVE-2026-150683</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150683" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-9M5M-CR24-M367</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150682 incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in router.isrestrictedtls that treats client certificate fingerprints missing from the certificate cache as unrestricted. clients holding a restricted tls certificate can renew it through the trust api while another request is in flight, gaining full access to the server and host root.">
+          <div class="headline"><h2>CVE-2026-150682</h2><span class="pill">CRITICAL · 9.0</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150682" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that treats client certificate fingerprints missing from the certificate cache as unrestricted. Clients holding a restricted TLS certificate can renew it through the trust API while another request is in flight,…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-9M5M-CR24-M367</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150681 incus before 7.7.0 contains a project restriction bypass vulnerability in allowprofileupdate and allowinstanceupdate that allows restricted project users to store blocked configuration by exploiting a rename race. attackers can rename a profile away and back around a put/patch to store raw.lxc keys, running commands as root on the host or crashing the daemon.">
+          <div class="headline"><h2>CVE-2026-150681</h2><span class="pill">CRITICAL · 9.0</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150681" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and allowInstanceUpdate that allows restricted project users to store blocked configuration by exploiting a rename race. Attackers can rename a profile away and back around a PUT/PATCH to store raw.lxc keys, running commands…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-MMH3-JFJC-6VC2</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150675 @better-auth/electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability that lets attackers skip two-factor authentication using desktop authorization codes issued before the second factor. attackers who know a user&#x27;s password can complete the first factor in the desktop sign-in flow and exchange the code at the electron token endpoint for a full session.">
+          <div class="headline"><h2>CVE-2026-150675</h2><span class="pill">CRITICAL · 9.1</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150675" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">@better-auth/electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability that lets attackers skip two-factor authentication using desktop authorization codes issued before the second factor. Attackers who know a user&#x27;s password can complete the first factor…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-9P5W-H4PR-FCRC</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: None</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150674 better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailotp plugin that allows unauthenticated attackers to reset victims&#x27; passwords. attackers controlling an accent-variant email address can request a reset via requestpasswordresetemailotp or forgetpasswordemailotp on accent-insensitive databases, receiving the victim&#x27;s otp to take over the account.">
+          <div class="headline"><h2>CVE-2026-150674</h2><span class="pill">CRITICAL · 9.1</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150674" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailOTP plugin that allows unauthenticated attackers to reset victims&#x27; passwords. Attackers controlling an accent-variant email address can request a reset via requestPasswordResetEmailOTP or…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-2F9C-7XJ7-GH55</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: None</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150649 letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db postgresql superuser on port 5432 with default letta/letta credentials. remote unauthenticated attackers can log in to read and modify every tenant&#x27;s agents, messages and secrets, and run os commands via copy from program.">
+          <div class="headline"><h2>CVE-2026-150649</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150649" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant&#x27;s agents, messages and secrets, and run OS commands via COPY FROM…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150421 a vulnerability was found in wavlink wl-wn570ha1-b and wl-wn570ha2 m_v260622. this impacts an unknown function of the file /protocol.csp of the component login handler. the manipulation results in missing authentication. the attack can be executed remotely. the exploit has been made public and could be used. the vendor was contacted early about this disclosure but did not respond in any way.">
+          <div class="headline"><h2>CVE-2026-150421</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150421" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used. The…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2025-8387 the zombify plugin for wordpress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createfilefromchunks function in all versions up to, and including, 1.7.5. this makes it possible for unauthenticated attackers to upload arbitrary files on the affected site&#x27;s server which may make remote code execution possible.">
+          <div class="headline"><h2>CVE-2025-8387</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-8387" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site&#x27;s server which may make…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150514 wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkbindmountrestrictions inspects only versioned docker api paths. attackers can send unversioned post /containers/create requests, bind-backed named volumes, volumesfrom, or unparseable json bodies to mount host directories and read or modify host files.">
+          <div class="headline"><h2>CVE-2026-150514</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150514" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST /containers/create requests,…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-C7VJ-4CQH-8CV9</dd></div>
+            <div><dt>Attack Vector</dt><dd>Adjacent</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150504 wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. attackers can submit the password to /login then post directly to /complete-2fa to obtain an admin session controlling invitations, media server users, and stored credentials.">
+          <div class="headline"><h2>CVE-2026-150504</h2><span class="pill">CRITICAL · 9.2</span></div>
+          <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150504" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /login then POST directly to /complete-2fa to obtain an admin session controlling invitations, media…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-3WC3-PJC7-WG3M</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
         <article class="card" data-search="cve-2026-62261 open access management (openam) is an access management solution. prior to 16.1.2, server-side groovy script compilation permits compile-time transformations such as @groovy.transform.asttest and @grab to execute arbitrary code before the runtime-only org.kohsuke.groovy.sandbox controls apply. compilerconfiguration lacks a secureastcustomizer and does not reject these transformations. an authenticated user with script validation or creation rights in any realm, including a delegated realm administrator authorized through realm modify delegation at /json/{realm}/scripts, can execute operating-system commands as the openam jvm user and compromise the entire instance and every hosted realm or tenant. validation alone triggers compilation, without persisting or executing the script through a scripting flow. the securitymanager backstop is ineffective on modern jdks and returns null on jdk 24 and later. this issue is fixed in version 16.1.2.">
           <div class="headline"><h2>CVE-2026-62261</h2><span class="pill">CRITICAL · 9.9</span></div>
           <p class="meta">Published 2026-12-11 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-62261" target="_blank" rel="noopener noreferrer">NVD record</a></p>
@@ -224,10 +449,10 @@
           </dl>
         </article>
 
-        <article class="card" data-search="cve-2026-150342 incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricted or revoked tls clients to gain unrestricted access to the server. attackers can renew certificates mid-request, edit their own project restrictions, or spoof cluster forwarding identity headers to obtain root-equivalent control of every project and instance.">
+        <article class="card" data-search="cve-2026-150342 incus before 7.7.0 contains a privilege escalation vulnerability in certificatepatch that allows restricted tls certificate holders to modify their own project restrictions via patch /1.0/certificates/{fingerprint}. attackers can patch their trust store entry with an unrestricted project list, or hold update requests open to overwrite administrator restrictions, gaining root-equivalent host access.">
           <div class="headline"><h2>CVE-2026-150342</h2><span class="pill">CRITICAL · 9.4</span></div>
           <p class="meta">Published 2026-12-11 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150342" target="_blank" rel="noopener noreferrer">NVD record</a></p>
-          <p class="summary">Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricted or revoked TLS clients to gain unrestricted access to the server. Attackers can renew certificates mid-request, edit their own project restrictions, or spoof cluster forwarding identity headers to obtain root-equivalent control…</p>
+          <p class="summary">Incus before 7.7.0 contains a privilege escalation vulnerability in certificatePatch that allows restricted TLS certificate holders to modify their own project restrictions via PATCH /1.0/certificates/{fingerprint}. Attackers can PATCH their trust store entry with an unrestricted project list, or hold update requests…</p>
           <dl>
             <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
@@ -284,10 +509,10 @@
           </dl>
         </article>
 
-        <article class="card" data-search="cve-2026-150338 incus before 7.7.0 contains a configuration injection vulnerability that allows clients to bypass project restrictions by shipping a liblxc configuration file in an image or backup volume. attackers can create a container from a crafted image, even in restricted projects, or race profile renames to store raw.lxc and run commands as root on the host.">
+        <article class="card" data-search="cve-2026-150338 incus before 7.7.0 contains a container configuration injection vulnerability that allows clients able to create containers to run root commands on the host by shipping a liblxc config file in an image or backup volume. attackers can place lxc.hook.* directives in a top-level config file that liblxc loads during forkstart, forkconsole or forkmigrate, bypassing restricted project settings and the raw.lxc block.">
           <div class="headline"><h2>CVE-2026-150338</h2><span class="pill">CRITICAL · 9.4</span></div>
           <p class="meta">Published 2026-12-11 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150338" target="_blank" rel="noopener noreferrer">NVD record</a></p>
-          <p class="summary">Incus before 7.7.0 contains a configuration injection vulnerability that allows clients to bypass project restrictions by shipping a liblxc configuration file in an image or backup volume. Attackers can create a container from a crafted image, even in restricted projects, or race profile renames to store raw.lxc and…</p>
+          <p class="summary">Incus before 7.7.0 contains a container configuration injection vulnerability that allows clients able to create containers to run root commands on the host by shipping a liblxc config file in an image or backup volume. Attackers can place lxc.hook.* directives in a top-level config file that liblxc loads during…</p>
           <dl>
             <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
@@ -2268,6 +2493,21 @@
           <div class="headline"><h2>CVE-2026-148947</h2><span class="pill">CRITICAL · 9.2</span></div>
           <p class="meta">Published 2026-12-09 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148947" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">C-COM Satellite Systems iNetVu 7715 Firmware before 9.11.1.1 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to hijack administrator sessions because the web interface keeps one global session state. While an administrator is logged in, attackers reaching the management…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-124957 a flaw was found in forklift-controller&#x27;s handling of conversion resources. a user permitted to create a conversion can select a target namespace, secret reference and container image. the controller creates the requested pod using its own privileges without checking the user&#x27;s authority over the selected resources. an attacker can use the resulting workload to disclose credentials from a protected namespace and escalate privileges, including to cluster administrator when sufficiently privileged credentials are accessible.">
+          <div class="headline"><h2>CVE-2026-124957</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-09 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124957" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A flaw was found in forklift-controller&#x27;s handling of Conversion resources. A user permitted to create a Conversion can select a target namespace, Secret reference and container image. The controller creates the requested Pod using its own privileges without checking the user&#x27;s authority over the selected resources.…</p>
           <dl>
             <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
