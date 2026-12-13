@@ -23,12 +23,72 @@
 </head>
 <body><main>
   <div class="top"><div><h1>Critical CVEs — 2026-12</h1>
-  <p class="muted">729 Critical / 10273 total CVEs · Generated 2026-12-12 23:09 UTC</p></div>
+  <p class="muted">733 Critical / 10450 total CVEs · Generated 2026-12-13 22:54 UTC</p></div>
   <input id="search" type="search" placeholder="Search CVE or description" aria-label="Search CVEs"></div>
   <div class="info">Source: NIST NVD CVE API. Entries are filtered by the selected CVSS metric's <b>CRITICAL</b> severity.
   Affected versions are NVD CPE applicability conditions (which may include additional AND constraints), not vendor-confirmed fixed versions.
   SAPIs and solutions may require vendor advisory verification. Data and severity can change after publication.</div>
   <section id="results">
+        <article class="card" data-search="cve-2026-151073 d-link dir-820lw rev a1 firmware through 1.01alb12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbitrary commands as root.">
+          <div class="headline"><h2>CVE-2026-151073</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-13 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151073" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbitrary commands as…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-151064 question2answer through 1.8.8 contains a weak password recovery vulnerability that allows unauthenticated attackers to take over accounts by reusing the emailcode embedded in mailing unsubscribe links. attackers holding a forwarded or intercepted unsubscribe link can submit the uncleared emailcode with the victim&#x27;s handle to reset.php, setting a new password and logging in as the victim.">
+          <div class="headline"><h2>CVE-2026-151064</h2><span class="pill">CRITICAL · 9.1</span></div>
+          <p class="meta">Published 2026-12-13 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151064" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Question2Answer through 1.8.8 contains a weak password recovery vulnerability that allows unauthenticated attackers to take over accounts by reusing the emailcode embedded in mailing unsubscribe links. Attackers holding a forwarded or intercepted unsubscribe link can submit the uncleared emailcode with the victim&#x27;s…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not specified by NVD; check the PHP/vendor advisory</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: None</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150458 a security flaw has been discovered in blackvue k970x plus 1.003. impacted is the function main of the file /res/system/www/blackvue_gps.cgi. the manipulation of the argument del results in stack-based buffer overflow. it is possible to launch the attack remotely. the exploit has been released to the public and may be used for attacks. the vendor was contacted early about this disclosure but did not respond in any way.">
+          <div class="headline"><h2>CVE-2026-150458</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-13 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150458" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-150454 a vulnerability has been found in nasa core flight system up to 7.0.2-rc2-oss. affected by this issue is the function to_lab_processgroundcommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. such manipulation leads to improper input validation. the attack can be executed remotely. the exploit has been disclosed to the public and may be used. the vendor was contacted early about this disclosure but did not respond in any way.">
+          <div class="headline"><h2>CVE-2026-150454</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-13 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150454" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit has been disclosed…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
         <article class="card" data-search="cve-2026-150703 the postiz support bot serves the postiz community server on discord. its administrator commands, its web configuration panel and its billing commands decided who may use them only by asking whether the person held the administrator permission in the server where the command was run. the bot did not check which server that was, registered its commands in every server it joined, kept one set of settings for all of them, and did not leave servers other than the postiz one. anyone who held the administrator permission in another server the bot had joined could therefore use every administrator function: change the bot&#x27;s integrations and settings, add themselves to the billing dashboard&#x27;s allowed users, and use the billing commands that refund payments and cancel or change subscriptions of postiz customers. discord applications can be added to any server by anyone unless the application&#x27;s owner turns off public installation, which is the default for a new application.">
           <div class="headline"><h2>CVE-2026-150703</h2><span class="pill">CRITICAL · 9.4</span></div>
           <p class="meta">Published 2026-12-12 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150703" target="_blank" rel="noopener noreferrer">NVD record</a></p>
