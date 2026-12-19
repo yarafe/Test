@@ -23,12 +23,477 @@
 </head>
 <body><main>
   <div class="top"><div><h1>Critical CVEs — 2026-12</h1>
-  <p class="muted">1160 Critical / 14609 total CVEs · Generated 2026-12-18 13:57 UTC</p></div>
+  <p class="muted">1205 Critical / 14858 total CVEs · Generated 2026-12-19 13:18 UTC</p></div>
   <input id="search" type="search" placeholder="Search CVE or description" aria-label="Search CVEs"></div>
   <div class="info">Source: NIST NVD CVE API. Entries are filtered by the selected CVSS metric's <b>CRITICAL</b> severity.
   Affected versions are NVD CPE applicability conditions (which may include additional AND constraints), not vendor-confirmed fixed versions.
   SAPIs and solutions may require vendor advisory verification. Data and severity can change after publication.</div>
   <section id="results">
+        <article class="card" data-search="cve-2026-152009 budibase is an open-source low-code platform. in affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/filesystem/plugin.ts uses node.js require() to load a plugin in the main server process after upload. an authenticated builder able to install a datasource plugin can cause its code to run with the server process&#x27;s privileges, which may be root in the default container. version 4.0.0 fixes the issue.">
+          <div class="headline"><h2>CVE-2026-152009</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-19 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152009" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-6WC7-W493-MW5M</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155920 llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. attackers can send a graph_compute request to ggml-rpc-server with a q8_0 tensor whose nb[0] is 0 feeding a ggml_op_dup node to read and write server process memory.">
+          <div class="headline"><h2>CVE-2026-155920</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155920" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor whose nb[0] is 0…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155912 linkpi enc1 firmware builds 20260731 through 20260930 contain an unauthenticated os command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. attackers can inject shell metacharacters into the name json parameter of the update action, which is passed unescaped to a wget exec call, to execute commands as root.">
+          <div class="headline"><h2>CVE-2026-155912</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155912" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passed unescaped to a…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not specified by NVD; check the PHP/vendor advisory</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155911 linkpi enc1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary link\ctx class methods via the json url parameter. attackers can call root::delresfile with a crafted data parameter that is concatenated into an exec() call to execute shell commands as root.">
+          <div class="headline"><h2>CVE-2026-155911</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155911" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data parameter that is concatenated into an…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not specified by NVD; check the PHP/vendor advisory</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155908 agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when agenta_auth_key is unset or left as &#x27;replace-me&#x27;. attackers can send &#x27;authorization: access replace-me&#x27; to /api/admin/ routes to reset passwords, create accounts and api keys, transfer organization ownership, and forge secret tokens for any user.">
+          <div class="headline"><h2>CVE-2026-155908</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155908" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as &#x27;replace-me&#x27;. Attackers can send &#x27;Authorization: Access replace-me&#x27; to /api/admin/ routes to reset passwords, create accounts and…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-8VCF-QP96-H3CW</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155706 a security vulnerability in hpe integrated lights-out 7, lights-out 6, and lights-out 5, ipmi-over-lan under certain conditions may provide unauthenticated access to authentication-related information.">
+          <div class="headline"><h2>CVE-2026-155706</h2><span class="pill">CRITICAL · 9.2</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155706" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A security vulnerability in HPE Integrated Lights-Out 7, Lights-Out 6, and Lights-Out 5, IPMI-over-LAN under certain conditions may provide unauthenticated access to authentication-related information.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-144287 use after free in the tcp listen handler in amazon freertos-plus-tcp from v4.2.0 before v4.4.3 might allow remote unauthenticated actor to crash the device or corrupt heap memory via a tcp connection request received while the device&#x27;s heap is exhausted. to remediate this issue, users should upgrade to v4.4.3 and apply the fix to any forked or derivative code.">
+          <div class="headline"><h2>CVE-2026-144287</h2><span class="pill">CRITICAL · 9.2</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144287" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Use after free in the TCP listen handler in Amazon FreeRTOS-Plus-TCP from V4.2.0 before V4.4.3 might allow remote unauthenticated actor to crash the device or corrupt heap memory via a TCP connection request received while the device&#x27;s heap is exhausted. To remediate this issue, users should upgrade to V4.4.3 and…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-XQW2-GMF2-CJR5</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-128891 ibm netezza appliance callhome 1.0.0.0 - 1.0.2.7, nps 11.3.0.2-if2 - 11.3.1.5, cyclops 11.3.0.2-if2 - 11.3.1.5, and platform 1.0.0.0 - 1.0.2.0 sp04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded &#x27;%s&#x27; placeholder.">
+          <div class="headline"><h2>CVE-2026-128891</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128891" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded &#x27;%s&#x27; placeholder.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155221 inclusion of functionality from an untrusted source exists in model loading in amazon deep java library before 0.37.0. this might allow an actor who controls a model package to run arbitrary code in the process that loads the model via java source files bundled in the package. to remediate this issue, users should upgrade amazon deep java library to version 0.37.0 or later, where compilation of bundled java sources is disabled by default and must be explicitly enabled.">
+          <div class="headline"><h2>CVE-2026-155221</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155221" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Inclusion of functionality from an untrusted source exists in model loading in Amazon Deep Java Library before 0.37.0. This might allow an actor who controls a model package to run arbitrary code in the process that loads the model via Java source files bundled in the package. To remediate this issue, users should…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-JR59-FGR8-6CW6</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155114 a command injection vulnerability in the audio, web and video conferencing (awv) component of mitel micollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper parameter sanitization. a successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.">
+          <div class="headline"><h2>CVE-2026-155114</h2><span class="pill">CRITICAL · 9.1</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155114" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper parameter sanitization. A successful…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-153056 improper authorization and race conditions in restricted project validation in lxd allow an authenticated user in a restricted project to set disallowed configuration options (such as raw.lxc), attach unauthorized host devices, and access or overwrite cross-project storage resources via concurrent instance or profile updates and unvalidated device or storage operations, resulting in host root privilege escalation.">
+          <div class="headline"><h2>CVE-2026-153056</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153056" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Improper authorization and race conditions in restricted project validation in LXD allow an authenticated user in a restricted project to set disallowed configuration options (such as raw.lxc), attach unauthorized host devices, and access or overwrite cross-project storage resources via concurrent instance or profile…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-6VV6-2XCF-PJ85</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-153054 path traversal, symlink following, and race conditions in instance and volume imports, migrations, and refreshes in lxd allow an authenticated user in a restricted project to read, overwrite, or delete arbitrary host files and other projects&#x27; volumes via untrusted resource names, crafted symlinks, or concurrent operations, resulting in host root privilege escalation.">
+          <div class="headline"><h2>CVE-2026-153054</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153054" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Path traversal, symlink following, and race conditions in instance and volume imports, migrations, and refreshes in LXD allow an authenticated user in a restricted project to read, overwrite, or delete arbitrary host files and other projects&#x27; volumes via untrusted resource names, crafted symlinks, or concurrent…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-WG3H-2CVM-6756</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-153053 improper authentication, authorization, and certificate validation in lxd allow a restricted client to bypass project isolation, obtain unrestricted access or cluster secrets, and access cross-project volumes via crafted requests or certificates.">
+          <div class="headline"><h2>CVE-2026-153053</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153053" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Improper authentication, authorization, and certificate validation in LXD allow a restricted client to bypass project isolation, obtain unrestricted access or cluster secrets, and access cross-project volumes via crafted requests or certificates.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-WV58-GRGP-4XJH</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-153051 improper privilege management and link following in disk devices and user namespace id mapping in lxd allow an authenticated user in a restricted project (or a local host user) to read or write host files and block devices or map containers to host uid 0 via crafted disk or id map configurations, resulting in host root privilege escalation.">
+          <div class="headline"><h2>CVE-2026-153051</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153051" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Improper privilege management and link following in disk devices and user namespace ID mapping in LXD allow an authenticated user in a restricted project (or a local host user) to read or write host files and block devices or map containers to host UID 0 via crafted disk or ID map configurations, resulting in host…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-CJJM-89W7-H7HC</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-153050 improper authorization in network device (nic) handling in lxd allows an authenticated user in a restricted project to attach instances to disallowed host interfaces or networks, hijack ip addresses or network forwards, signal host processes, and disrupt host interfaces via crafted nic configurations.">
+          <div class="headline"><h2>CVE-2026-153050</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153050" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Improper authorization in network device (NIC) handling in LXD allows an authenticated user in a restricted project to attach instances to disallowed host interfaces or networks, hijack IP addresses or network forwards, signal host processes, and disrupt host interfaces via crafted NIC configurations.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-PVGJ-QMXC-244M</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: Low; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-153047 improper authorization in ovn network configuration in lxd allows an authenticated user in a restricted project to hijack external or cross-project ip addresses, intercept traffic, announce arbitrary bgp prefixes, and modify or view other projects&#x27; network resources via unauthorized addresses, routes, nat entries, or peerings.">
+          <div class="headline"><h2>CVE-2026-153047</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153047" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Improper authorization in OVN network configuration in LXD allows an authenticated user in a restricted project to hijack external or cross-project IP addresses, intercept traffic, announce arbitrary BGP prefixes, and modify or view other projects&#x27; network resources via unauthorized addresses, routes, NAT entries, or…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-5XHV-JP7G-FWPQ</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: Low; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-153034 os command injection in xtables firewall rule teardown in lxd allows an authenticated user with container creation permissions to execute arbitrary commands as root on the host via shell metacharacters in an instance interface host name.">
+          <div class="headline"><h2>CVE-2026-153034</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153034" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">OS command injection in xtables firewall rule teardown in LXD allows an authenticated user with container creation permissions to execute arbitrary commands as root on the host via shell metacharacters in an instance interface host name.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-9423-RJR5-J2VW</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-153033 incorrect permission assignment for critical resource in the migration rsync receiver in lxd allows an authenticated user with container creation permissions to access host block devices via transferring device nodes during instance migration.">
+          <div class="headline"><h2>CVE-2026-153033</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153033" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Incorrect permission assignment for critical resource in the migration rsync receiver in LXD allows an authenticated user with container creation permissions to access host block devices via transferring device nodes during instance migration.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-VGQQ-8MQX-J7J3</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-146888 a command injection vulnerability in the audio, web, and video (awv) conferencing component of mitel micollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. a successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. it was exploited in the wild in december 2026.">
+          <div class="headline"><h2>CVE-2026-146888</h2><span class="pill">CRITICAL · 9.0</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146888" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-127164 in lxd, a missing authorization vulnerability allows an authenticated attacker with edit permission on a profile in an unrestricted project to execute commands as root on the host of a multi-tenant lxd server. profile updates propagate the merged configuration to every instance that uses the profile, including instances in restricted projects, without running the restriction checks that direct instance edits enforce, as only the profile&#x27;s own project is checked. this allows an attacker to add security.privileged=true or a raw.lxc pre-start hook to a profile inherited by an instance inside a project whose restricted.containers.privilege setting forbids it, launch the resulting privileged container, and execute arbitrary commands as root on the host.">
+          <div class="headline"><h2>CVE-2026-127164</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-127164" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">In LXD, a missing authorization vulnerability allows an authenticated attacker with edit permission on a profile in an unrestricted project to execute commands as root on the host of a multi-tenant LXD server. Profile updates propagate the merged configuration to every instance that uses the profile, including…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-RC2Q-6638-4368</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155121 a command injection vulnerability in the nupoint unified messaging (npm) component of mitel micollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. a successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.">
+          <div class="headline"><h2>CVE-2026-155121</h2><span class="pill">CRITICAL · 10.0</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155121" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155120 a command injection vulnerability in the nupoint unified messaging (npm) component of mitel micollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. a successful exploit could allow the attacker to achieve remote code execution, with impacts to the integrity and availability of the system.">
+          <div class="headline"><h2>CVE-2026-155120</h2><span class="pill">CRITICAL · 10.0</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155120" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: None; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155119 a command injection vulnerability in the nupoint unified messaging (npm) component of mitel micollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in a user-directory search function. a successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.">
+          <div class="headline"><h2>CVE-2026-155119</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155119" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in a user-directory search function. A…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-146868 an arbitrary file upload vulnerability in the micollab client service component of mitel micollab and mivoice business solution virtual instance (mivb svi) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. a successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. this vulnerability affects micollab through 10.3 (10.3.0.18) and mivoice business solution virtual instance (mivb svi) through 2.1 (2.1.0.9). it was exploited in the wild in december 2026.">
+          <div class="headline"><h2>CVE-2026-146868</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146868" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-132058 perfex crm is vulnerable to insecure deserialization of untrusted data at the /admin/authentication/ endpoint. the autologin (&quot;remember me&quot;) cookie is passed to php&#x27;s unserialize() before authentication, which allows an unauthenticated remote attacker to submit a crafted cookie and execute arbitrary code, leading to remote code execution. the issue was fixed in 3.4.1. the vendor recommends upgrading to the latest release, 3.4.2, which includes other fixes as well.">
+          <div class="headline"><h2>CVE-2026-132058</h2><span class="pill">CRITICAL · 10.0</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132058" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin/authentication/ endpoint. The autologin (&quot;remember me&quot;) cookie is passed to PHP&#x27;s unserialize() before authentication, which allows an unauthenticated remote attacker to submit a crafted cookie and execute arbitrary code, leading to…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not specified by NVD; check the PHP/vendor advisory</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155698 the blog application lets xwiki users create and manage blog posts. it is not bundled with xwiki standard by default and must be installed manually, so only instances where it is installed are affected. starting in version 9.4, an attacker with view right can execute arbitrary code with elevated rights by injecting specially crafted code in the reference property of several blog macros: blogpostlayoutcards, blogpostlayoutcompact, blogpostlayoutfull, blogpostlayoutimage, blogpostlayoutlink and blogpostlist. the vulnerability has been patched in blog application 9.15.10. the patch from commit 5c5c473fc721d16ba3fa5f440f58f4207543946a https://github.com/xwiki-contrib/application-blog/commit/5c5c473fc721d16ba3fa5f440f58f4207543946a can be applied manually as a workaround.">
+          <div class="headline"><h2>CVE-2026-155698</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155698" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">The Blog Application lets XWiki users create and manage blog posts. It is not bundled with XWiki Standard by default and must be installed manually, so only instances where it is installed are affected. Starting in version 9.4, an attacker with view right can execute arbitrary code with elevated rights by injecting…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-4PQV-XRV8-CCPF</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-155645 phpxmlrpc before 4.11.7 contains a php code injection vulnerability in wrapper::buildwrapmethodsource that allows malicious xml-rpc servers to execute code by supplying unescaped method names. attackers controlling or intercepting a server can return a system.listmethods name containing a single quote and php code, which executes via eval() when the client wraps that server.">
+          <div class="headline"><h2>CVE-2026-155645</h2><span class="pill">CRITICAL · 9.2</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155645" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">phpxmlrpc before 4.11.7 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource that allows malicious XML-RPC servers to execute code by supplying unescaped method names. Attackers controlling or intercepting a server can return a system.listMethods name containing a single quote and PHP code,…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not specified by NVD; check the PHP/vendor advisory</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-6MVH-RHX6-3RPP</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-129697 missing authentication for critical function vulnerability in myddleware allows unauthenticated attackers with network access to create users with role role_super_admin, thereby take over the myddleware instance. this issue affects myddleware: from 4.2.0 through 4.3.1.">
+          <div class="headline"><h2>CVE-2026-129697</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-129697" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Missing authentication for critical function vulnerability in Myddleware allows unauthenticated attackers with network access to create users with role ROLE_SUPER_ADMIN, thereby take over the Myddleware instance. This issue affects Myddleware: from 4.2.0 through 4.3.1.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-128899 external control of file name or path vulnerability in secomea gatemanager allows file manipulation. this issue affects gatemanager: 11.9.626463021;0.">
+          <div class="headline"><h2>CVE-2026-128899</h2><span class="pill">CRITICAL · 10.0</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128899" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">External control of file name or path vulnerability in Secomea GateManager allows File Manipulation. This issue affects GateManager: 11.9.626463021;0.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: None; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-128897 server-side request forgery (ssrf) vulnerability in secomea gatemanager allows server side request forgery. this issue affects gatemanager: 11.9.626463021;0.">
+          <div class="headline"><h2>CVE-2026-128897</h2><span class="pill">CRITICAL · 10.0</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128897" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Server-Side request forgery (SSRF) vulnerability in Secomea GateManager allows Server Side Request Forgery. This issue affects GateManager: 11.9.626463021;0.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-110515 authorization bypass through user-controlled key vulnerability in secomea gatemanager allows accessing functionality not properly constrained by acls and exploiting incorrectly configured access control security levels. this issue affects gatemanager: 11.9.626364010;0.">
+          <div class="headline"><h2>CVE-2026-110515</h2><span class="pill">CRITICAL · 9.9</span></div>
+          <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110515" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Authorization bypass through User-Controlled key vulnerability in Secomea GateManager allows Accessing Functionality Not Properly Constrained by ACLs and Exploiting Incorrectly Configured Access Control Security Levels. This issue affects GateManager: 11.9.626364010;0.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
         <article class="card" data-search="cve-2026-155599 voidauth through 1.19.4 contains an authentication bypass vulnerability that allows attackers to skip totp multi-factor authentication by enrolling passkeys through password-reset endpoints. attackers holding a victim&#x27;s password-reset link can call /api/public/reset_password/passkey/start and /end to register a passkey and log in without the totp code.">
           <div class="headline"><h2>CVE-2026-155599</h2><span class="pill">CRITICAL · 9.1</span></div>
           <p class="meta">Published 2026-12-18 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155599" target="_blank" rel="noopener noreferrer">NVD record</a></p>
@@ -929,10 +1394,10 @@
           </dl>
         </article>
 
-        <article class="card" data-search="cve-2026-133146 an improper validation vulnerability exists in default, unhardened self-hosted deployments of pingam (including standalone pingam with pingidm and forgeops deployments) when self-service registration journeys are exposed in the top-level realm. under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.">
-          <div class="headline"><h2>CVE-2026-133146</h2><span class="pill">CRITICAL · 9.5</span></div>
-          <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133146" target="_blank" rel="noopener noreferrer">NVD record</a></p>
-          <p class="summary">An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides…</p>
+        <article class="card" data-search="cve-2026-145774 a remote attacker can get spf welcomelist and dmarc passes for forged mail in spamassassin by sending a message with a crafted helo name or crafted envelope addresses. this issue affects apache spamassassin: from 4.0.0 before 4.0.3. users are recommended to upgrade to version 4.0.3, which fixes the issue.">
+          <div class="headline"><h2>CVE-2026-145774</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145774" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">A remote attacker can get SPF welcomelist and DMARC passes for forged mail in SpamAssassin by sending a message with a crafted HELO name or crafted envelope addresses. This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.</p>
           <dl>
             <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
@@ -941,6 +1406,21 @@
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
             <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-133146 an improper validation vulnerability exists within default, unhardened self-hosted platform deployments of pingam (including deployments where pingidm is configured for user management, as well as forgeops deployments) when self-service registration journeys are exposed in the top-level realm. under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.">
+          <div class="headline"><h2>CVE-2026-133146</h2><span class="pill">CRITICAL · 9.5</span></div>
+          <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133146" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions,…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd><ul><li>pingidentity:pingam: &gt;= 7.0.0, &lt;= 7.0.2</li><li>pingidentity:pingam: &gt;= 7.1.0, &lt;= 7.1.4</li><li>pingidentity:pingam: &gt;= 7.2.0, &lt;= 7.2.2</li><li>pingidentity:pingam: &gt;= 7.3.0, &lt;= 7.3.3</li><li>pingidentity:pingam: &gt;= 7.4.0, &lt;= 7.4.2</li><li>pingidentity:pingam: &gt;= 7.5.0, &lt;= 7.5.3</li><li>pingidentity:pingam: &gt;= 8.0.0, &lt;= 8.0.2</li><li>pingidentity:pingam: version 8.1.0</li><li>+1 other CPE matches</li></ul></dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133146" target="_blank" rel="noopener noreferrer">www.cisa.gov</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -1424,6 +1904,36 @@
           </dl>
         </article>
 
+        <article class="card" data-search="cve-2026-149217 apache pinot 1.6.0 is affected when the broker uses either built-in basic auth provider, whether backed by configured principals or zookeeper. the broker sql routing debug endpoints can return routing metadata to callers without valid credentials or permission to access the target table. the metadata can include server instance identifiers and segment names. it is unknown whether earlier releases are affected. users should upgrade to apache pinot 1.6.1, the first release that contains the fix. the fix was merged in apache pinot pr #20506 (commit 4b98b1e5bd) and backported in commit e798d0e1db.">
+          <div class="headline"><h2>CVE-2026-149217</h2><span class="pill">CRITICAL · 9.1</span></div>
+          <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149217" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Apache Pinot 1.6.0 is affected when the broker uses either built-in Basic Auth provider, whether backed by configured principals or ZooKeeper. The broker SQL routing debug endpoints can return routing metadata to callers without valid credentials or permission to access the target table. The metadata can include…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: None; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-148701 apache pinot 0.10.0 through 1.6.0 allows some direct single-stage server grpc queries to invoke groovy even when the broker or table query policy disables it. this affects deployments where a client can reach the server query listener and satisfy any applicable transport and table access controls. supplied groovy can execute in the server process. the upstream fix enforces the policy at the server listener and rejects these queries at grpc brokers before dispatch. users should upgrade to apache pinot 1.6.1, the first release containing the fix.">
+          <div class="headline"><h2>CVE-2026-148701</h2><span class="pill">CRITICAL · 9.1</span></div>
+          <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148701" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Apache Pinot 0.10.0 through 1.6.0 allows some direct single-stage server gRPC queries to invoke Groovy even when the broker or table query policy disables it. This affects deployments where a client can reach the server query listener and satisfy any applicable transport and table access controls. Supplied Groovy can…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: None; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
         <article class="card" data-search="cve-2026-147386 a flaw was found in wasmtime&#x27;s cranelift code generator component. an attacker could exploit an overflow vulnerability in jump offset calculations when processing code near extreme memory boundaries. this flaw allows an attacker to cause memory corruption, potentially leading to arbitrary code execution or a denial of service (dos).">
           <div class="headline"><h2>CVE-2026-147386</h2><span class="pill">CRITICAL · 9.8</span></div>
           <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147386" target="_blank" rel="noopener noreferrer">NVD record</a></p>
@@ -1454,10 +1964,70 @@
           </dl>
         </article>
 
+        <article class="card" data-search="cve-2026-144415 apache pinot controller validates submitted schemas against stored table configuration before enforcing controller authorization. validation errors can disclose limited table metadata, including table names and types and, in later affected versions, schema compatibility details. this affects deployments that rely on controller access controls and allow untrusted callers to reach the schema validation endpoint. apache pinot pull request #19235 (e191209e31) moved controller authorization ahead of schema validation. apache pinot 1.6.1, released december 16, 2026, includes the controller backport (ab8435a9a0) and is the first fixed release. users should upgrade to apache pinot 1.6.1 or later.">
+          <div class="headline"><h2>CVE-2026-144415</h2><span class="pill">CRITICAL · 9.1</span></div>
+          <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144415" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Apache Pinot Controller validates submitted schemas against stored table configuration before enforcing controller authorization. Validation errors can disclose limited table metadata, including table names and types and, in later affected versions, schema compatibility details. This affects deployments that rely on…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: None</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-140183 apache pinot 0.5.0 through 1.6.0 can spend excessive controller worker time processing deeply nested archive paths during segment uploads. this can delay other controller work. limit segment uploads to trusted ingestion principals and bound concurrent uploads. apache pinot 1.6.1, released december 16, 2026, is the first release containing the fix. users should upgrade to apache pinot 1.6.1.">
+          <div class="headline"><h2>CVE-2026-140183</h2><span class="pill">CRITICAL · 9.1</span></div>
+          <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140183" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Apache Pinot 0.5.0 through 1.6.0 can spend excessive controller worker time processing deeply nested archive paths during segment uploads. This can delay other controller work. Limit segment uploads to trusted ingestion principals and bound concurrent uploads. Apache Pinot 1.6.1, released December 16, 2026, is the…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: None; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
         <article class="card" data-search="cve-2026-138352 in apache pinot versions 1.2.0 through 1.6.0 inclusive, the protobuf codegen decoder allowed a realtime table configuration to select a java jar from a location writable by an untrusted party. a caller able to configure such a table and supply the jar could execute arbitrary code with the operating-system privileges of the pinot server when it initialized the decoder. in deployments where the controller management api was reachable and permitted anonymous table and segment writes, a remote caller could exercise those privileges without credentials. the reporter demonstrated the issue on 1.6.0. the affected range is based on release source. on december 1, 2026, the reporter verified that the fix merged into master (commit c3cf244) prevented code execution in the reported deployment. apache pinot 1.6.1, released december 16, 2026, is the first apache pinot release containing this fix. on affected releases, restrict controller access to trusted operator and service networks, enforce controller authentication, and limit table configuration and segment writes to trusted identities. review realtime tables using protobufcodegenmessagedecoder. where compatible, use protobufmessagedecoder with an operator-controlled descriptor. upgrade to apache pinot 1.6.1. if you use the protobuf codegen decoder, configure the server jvm property pinot.protobuf.codegen.decoder.allowed.jar.locations on each consuming server before rolling out the upgrade. allow only directories or storage prefixes writable by trusted administrators. exclude segment storage and tenant-writable locations. the property has no effect on 1.6.0.">
           <div class="headline"><h2>CVE-2026-138352</h2><span class="pill">CRITICAL · 9.8</span></div>
           <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138352" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">In Apache Pinot versions 1.2.0 through 1.6.0 inclusive, the Protobuf codegen decoder allowed a realtime table configuration to select a Java JAR from a location writable by an untrusted party. A caller able to configure such a table and supply the JAR could execute arbitrary code with the operating-system privileges…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-138351 apache pinot 0.11.0 through 1.6.0 uses a fixed bootstrap password when a controller configured for zookeeper basic auth initializes an empty user store and the operator omits access.control.init.password. the controller creates administrator records for the controller, broker, and server with the same credential. a person with network access to a service that authenticates against an unchanged record can gain its administrative privileges without a previously issued account. zookeeper basic auth is opt-in. broker and server exposure depends on their respective authentication configurations. for a new deployment using this factory, set a unique, deployment-specific bootstrap password before initializing the user store. for an existing deployment, check all three component records and rotate any default credentials. editing the bootstrap configuration or restarting the controller does not rotate existing accounts. apache pinot 1.6.1, released december 16, 2026, is the first release containing the fix. users should upgrade to apache pinot 1.6.1. this version requires a nonblank bootstrap password before creating the first user records. upgrading does not rotate existing administrator passwords.">
+          <div class="headline"><h2>CVE-2026-138351</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138351" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Apache Pinot 0.11.0 through 1.6.0 uses a fixed bootstrap password when a controller configured for ZooKeeper Basic Auth initializes an empty user store and the operator omits access.control.init.password. The controller creates administrator records for the controller, broker, and server with the same credential. A…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-136456 apache pinot versions 1.0.0 through 1.6.0 have an authentication bypass affecting broker administration when zookeeper-backed basic auth is enabled on the broker. in pinot 1.6.0, a caller who can reach the broker administration api without passing an independent authentication check can read protected operational metadata, such as instance tags, and change the broker’s runtime logging level without pinot credentials. operators can mitigate the issue by restricting broker administration to authenticated management traffic. apache pinot 1.6.1, released on december 16, 2026, is the first release containing the fix. users of zookeeper-backed basic auth on the broker should upgrade to apache pinot 1.6.1.">
+          <div class="headline"><h2>CVE-2026-136456</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-17 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136456" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Apache Pinot versions 1.0.0 through 1.6.0 have an authentication bypass affecting broker administration when ZooKeeper-backed Basic Auth is enabled on the broker. In Pinot 1.6.0, a caller who can reach the broker administration API without passing an independent authentication check can read protected operational…</p>
           <dl>
             <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
@@ -1539,6 +2109,36 @@
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-151078 clone versions before 0.53 for perl give new data a stale clone when a tied fetch frees data already cloned and the new data reuses its address. clone recursively copies perl data structures. clone records each copied source by its address and holds a reference to the copy but not to the source. if perl code run during the clone, such as a tied fetch, frees a recorded source, data allocated later at the same address is given the earlier clone. the clone can hold another record&#x27;s data, or a value of another type where the source has a hash or scalar. a fetch that frees a container clone is still walking may also cause reads of freed memory.">
+          <div class="headline"><h2>CVE-2026-151078</h2><span class="pill">CRITICAL · 9.1</span></div>
+          <p class="meta">Published 2026-12-16 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151078" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address. Clone recursively copies Perl data structures. clone records each copied source by its address and holds a reference to the copy but not to the source. If perl code run…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: None; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-151077 clone versions before 0.53 for perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original. clone recursively copies perl data structures. an element of a threads::shared array, or a shared element passed to clone directly, is read through a proxy. clone does not copy the hash, array or object such an element refers to, so the clone refers to the shared original. past the recursion limit, an element of a shared array is kept in the clone as the proxy itself, which does not keep the array alive. writes through the clone change the shared original in every thread. once the shared array is freed, the clone reads and writes freed memory.">
+          <div class="headline"><h2>CVE-2026-151077</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-16 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151077" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original. Clone recursively copies Perl data structures. An element of a threads::shared array, or a shared element passed to clone directly, is read through a proxy. clone does not…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: Low; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
             <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
           </dl>
@@ -2054,6 +2654,21 @@
           </dl>
         </article>
 
+        <article class="card" data-search="cve-2026-136824 (incomplete internal state distinction) vulnerability in apache tomcat when processing websocket messages using permessage-deflate and a message is received for which the application has not configured a handler. this issue affects apache tomcat: from 11.0.0-m1 through 11.0.29, from 10.1.0-m1 through 10.1.62, from 9.0.0.m1 through 9.0.124. the following versions were eol at the time the cve was created but are known to be affected: from 8.5.0 through 8.5.100, from 7.0.56 through 7.0.109. older unsupported versions may also be affected. users are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.">
+          <div class="headline"><h2>CVE-2026-136824</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-16 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136824" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">(Incomplete Internal State Distinction) vulnerability in Apache Tomcat when processing WebSocket messages using permessage-deflate and a message is received for which the application has not configured a handler. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
         <article class="card" data-search="cve-2026-121878 a vulnerability has been identified in sicam fsi manager (all versions &lt; v1.5.0). hard-coded credentials authentication bypass which could allow an unauthenticated remote attacker to execute arbitrary code">
           <div class="headline"><h2>CVE-2026-121878</h2><span class="pill">CRITICAL · 9.3</span></div>
           <p class="meta">Published 2026-12-16 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121878" target="_blank" rel="noopener noreferrer">NVD record</a></p>
@@ -2144,10 +2759,55 @@
           </dl>
         </article>
 
+        <article class="card" data-search="cve-2026-142562 on arm, xen does not check that the address given to gnttabop_unmap_grant_ref is where the grant is mapped. this allows a domain to keep a granted page mapped in its second stage translation after the grant has been released. no reference to the page is held for such a left-over mapping, so the page can be freed and re-used while the domain still has access to it.">
+          <div class="headline"><h2>CVE-2026-142562</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-16 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142562" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">On Arm, Xen does not check that the address given to GNTTABOP_unmap_grant_ref is where the grant is mapped. This allows a domain to keep a granted page mapped in its second stage translation after the grant has been released. No reference to the page is held for such a left-over mapping, so the page can be freed and…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
         <article class="card" data-search="cve-2026-121566 the gravity forms plugin for wordpress is vulnerable to remote code execution in all versions up to, and including, 3.2.2 via the copy_post_image function. this is due to insufficient authorization and input validation in the rest api v1 key derivation, a wp_hash() oracle exposed via an unauthenticated admin-ajax handler, and missing path canonicalization in copy_post_image allowing extension bypass and directory traversal. this makes it possible for unauthenticated attackers to execute code on the server. exploitation requires the administrator to have enabled the legacy v1 rest api and saved its auto-generated default keys unchanged running it as an admin user (default), and a gravity form must be publicly embedded on the front end so the attacker can reach the wp_hash() oracle via the freely obtainable gform_ajax_submission nonce.">
           <div class="headline"><h2>CVE-2026-121566</h2><span class="pill">CRITICAL · 9.8</span></div>
           <p class="meta">Published 2026-12-16 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121566" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">The Gravity Forms plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.2.2 via the copy_post_image function. This is due to insufficient authorization and input validation in the REST API v1 key derivation, a wp_hash() oracle exposed via an unauthenticated admin-ajax…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-119787 when descending npt page tables, truncation of the incoming gfn can occur, as it is expected that the upper bits are all zero. due to a missing bounds check they may not be, resulting in p2m and iommu mappings to potentially go out of sync: an entry may thus later be removed from the p2m (as the authoritative source) wihtout also being removed from the iommu page tables.">
+          <div class="headline"><h2>CVE-2026-119787</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-16 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119787" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">When descending NPT page tables, truncation of the incoming GFN can occur, as it is expected that the upper bits are all zero. Due to a missing bounds check they may not be, resulting in P2M and IOMMU mappings to potentially go out of sync: An entry may thus later be removed from the P2M (as the authoritative source)…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-119786 for hvm and pvh guests, xen defers the iommu tlb flush done in xenmem_add_to_physmap_one() to its caller xenmem_add_to_physmap() which is used to implement xenmem_add_to_physmap and xen_dmop_relocate_memory hypercalls. however the iommu flush done in xenmem_add_to_physmap() might not be wide enough. this may leave stale iommu tlb entries, allowing the guest access to memory no longer assigned to it.">
+          <div class="headline"><h2>CVE-2026-119786</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-16 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119786" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one() to its caller xenmem_add_to_physmap() which is used to implement XENMEM_add_to_physmap and XEN_DMOP_relocate_memory hypercalls. However the IOMMU flush done in xenmem_add_to_physmap() might not be wide enough. This may leave…</p>
           <dl>
             <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
@@ -10309,13 +10969,13 @@
           <p class="meta">Published 2026-12-09 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141710" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>google:chrome: &lt; 158.0.8127.107</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html" target="_blank" rel="noopener noreferrer">chromereleases.googleblog.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -10399,13 +11059,13 @@
           <p class="meta">Published 2026-12-09 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141691" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">Use after free in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>google:chrome: &lt; 158.0.8127.107</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html" target="_blank" rel="noopener noreferrer">chromereleases.googleblog.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -11479,13 +12139,13 @@
           <p class="meta">Published 2026-12-08 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130098" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>microsoft:365_apps: version range not specified</li><li>microsoft:office_2021: version range not specified</li><li>microsoft:office_2024: version range not specified</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130098" target="_blank" rel="noopener noreferrer">msrc.microsoft.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -11494,13 +12154,28 @@
           <p class="meta">Published 2026-12-08 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130095" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>microsoft:365_apps: version range not specified</li><li>microsoft:office_2021: version range not specified</li><li>microsoft:office_2024: version range not specified</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130095" target="_blank" rel="noopener noreferrer">msrc.microsoft.com</a></li></ul></dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-129213 out-of-bounds read in microsoft office visio allows an unauthorized attacker to execute code over a network.">
+          <div class="headline"><h2>CVE-2026-129213</h2><span class="pill">CRITICAL · 9.8</span></div>
+          <p class="meta">Published 2026-12-08 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-129213" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Out-of-bounds read in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd><ul><li>microsoft:365_apps: version range not specified</li><li>microsoft:office_2021: version range not specified</li><li>microsoft:office_2024: version range not specified</li></ul></dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>Check the vendor's patch and supported fixed-version guidance: <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129213" target="_blank" rel="noopener noreferrer">Patch reference</a>.</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129213" target="_blank" rel="noopener noreferrer">msrc.microsoft.com</a></li></ul></dd></div>
           </dl>
         </article>
 
