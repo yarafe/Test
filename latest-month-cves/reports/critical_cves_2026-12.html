@@ -23,12 +23,132 @@
 </head>
 <body><main>
   <div class="top"><div><h1>Critical CVEs — 2026-12</h1>
-  <p class="muted">1472 Critical / 18333 total CVEs · Generated 2026-12-24 14:53 UTC</p></div>
+  <p class="muted">1481 Critical / 18632 total CVEs · Generated 2026-12-25 14:49 UTC</p></div>
   <input id="search" type="search" placeholder="Search CVE or description" aria-label="Search CVEs"></div>
   <div class="info">Source: NIST NVD CVE API. Entries are filtered by the selected CVSS metric's <b>CRITICAL</b> severity.
   Affected versions are NVD CPE applicability conditions (which may include additional AND constraints), not vendor-confirmed fixed versions.
   SAPIs and solutions may require vendor advisory verification. Data and severity can change after publication.</div>
   <section id="results">
+        <article class="card" data-search="cve-2026-159700 tastyigniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the admin table widget that renders unescaped cell values as html. authenticated customers can set their name to a script payload that executes when administrators view tables like coupon redemption history, allowing creation of super user accounts.">
+          <div class="headline"><h2>CVE-2026-159700</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-25 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159700" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the admin Table widget that renders unescaped cell values as HTML. Authenticated customers can set their name to a script payload that executes when administrators view tables like coupon redemption history, allowing creation…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-W28G-2XC8-2WGG</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: None</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-143802 authorization bypass through user-controlled key vulnerability in the vestel smart life api, part of the vendor-hosted vestel smart life cloud backend, allows an authenticated attacker to take control of another customer&#x27;s home by modifying the client-writable custom:record_id aws cognito attribute. a successful attack lets the attacker view the victim&#x27;s rooms, home members and devices, control those devices, create home invitations, and obtain authorization codes for third-party integrations. this issue affects vestel smart life accounts in turkey that were created before 2024-04-15.">
+          <div class="headline"><h2>CVE-2026-143802</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-25 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143802" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life cloud backend, allows an authenticated attacker to take control of another customer&#x27;s home by modifying the client-writable custom:record_id AWS Cognito attribute. A successful…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: Low; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-113346 missing critical step in authentication in nec platforms,ltd univerge sv9100 uc suite v7.7.3 and earlier allows an unauthenticated third party to gain unauthorized access to information on the server and execute arbitrary programs.">
+          <div class="headline"><h2>CVE-2026-113346</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-25 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-113346" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and earlier allows an unauthenticated third party to gain unauthorized access to information on the server and execute arbitrary programs.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-159640 dokploy 0.28.0 before 0.31.0 contains an os command injection and path traversal vulnerability in generateapplypatchescommand() that allows authenticated users to inject shell commands via an unsanitized patch filepath. attackers with service create permission can store a patch via patch.create or patch.savefileaspatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.">
+          <div class="headline"><h2>CVE-2026-159640</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-25 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159640" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-6HX3-6R7F-PW6W, GHSA-PHRR-H3MM-9VP6</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-159580 argo cd from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for bitbucket cloud and azure devops pull request generators. non-admin users who can manage applicationsets can point generators at attacker-controlled hosts with a tokenref to leak secrets like argocd-secret and mint admin tokens.">
+          <div class="headline"><h2>CVE-2026-159580</h2><span class="pill">CRITICAL · 9.0</span></div>
+          <p class="meta">Published 2026-12-24 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159580" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators. Non-admin users who can manage ApplicationSets can point generators at attacker-controlled hosts with a tokenRef to leak secrets like argocd-secret and mint admin tokens.</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-8F76-VWJJ-HXGQ</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-159568 argo cd from 1.2.0 before 3.4.19, 3.5.x before 3.5.13, and 3.6.x before 3.6.7 contains a stored cross-site scripting vulnerability in the unauthenticated /api/badge endpoint, which inserts application health status, sync status, and revision fields into the badge svg without escaping. a user permitted to create applications can plant script markup in these fields that executes on the argo cd origin with the session of any logged-in user who opens the badge url.">
+          <div class="headline"><h2>CVE-2026-159568</h2><span class="pill">CRITICAL · 9.3</span></div>
+          <p class="meta">Published 2026-12-24 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159568" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Argo CD from 1.2.0 before 3.4.19, 3.5.x before 3.5.13, and 3.6.x before 3.6.7 contains a stored cross-site scripting vulnerability in the unauthenticated /api/badge endpoint, which inserts Application health status, sync status, and revision fields into the badge SVG without escaping. A user permitted to create…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-88WR-8QW5-5GWV</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: None</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-159564 argo cd 2.1.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a kustomize helmcharts releasename. attackers can upload a kustomization through getmanifestswithfiles setting releasename to --post-renderer=/bin/sh, piping attacker-controlled rendered yaml to the shell to expose repository contents and credentials.">
+          <div class="headline"><h2>CVE-2026-159564</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-24 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159564" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Argo CD 2.1.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload a Kustomization through…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-43VJ-MR2C-F2GW</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-159562 argo cd 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the source hydrator is enabled, follow committed symbolic links into their clone&#x27;s .git directory because the symlink check does not reject links into .git. an attacker who can push to a tracked repository can symlink kustomization.yaml, the helm dependency marker, or hydrated output files into .git to overwrite head, so a committed git configuration runs arbitrary commands as the server user on the next fetch.">
+          <div class="headline"><h2>CVE-2026-159562</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-24 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159562" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone&#x27;s .git directory because the symlink check does not reject links into .git. An attacker who can push to a tracked…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>GHSA-32J2-VQVW-HJ3M</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
         <article class="card" data-search="cve-2026-159443 facilemanager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject sql through post parameter names in admin-servers.php client registration. attackers can use the default account key with addserial and update_from_client to read password hashes and ssh private keys via buildconf.php and activate unapproved servers.">
           <div class="headline"><h2>CVE-2026-159443</h2><span class="pill">CRITICAL · 10.0</span></div>
           <p class="meta">Published 2026-12-24 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159443" target="_blank" rel="noopener noreferrer">NVD record</a></p>
@@ -1447,6 +1567,21 @@
             <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>GHSA-9H9R-9997-89PW</dd></div>
+            <div><dt>Attack Vector</dt><dd>Network</dd></div>
+            <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
+            <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
+            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+          </dl>
+        </article>
+
+        <article class="card" data-search="cve-2026-157897 seadoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyoperations() that allows authenticated users or edit-enabled share link holders to write object.prototype keys via crafted slate operations. attackers can send set_node and insert_node operations with __proto__ paths to bypass auth checks, inject sql through the mysql connection, and execute os commands via seahub pickle deserialization.">
+          <div class="headline"><h2>CVE-2026-157897</h2><span class="pill">CRITICAL · 9.4</span></div>
+          <p class="meta">Published 2026-12-22 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157897" target="_blank" rel="noopener noreferrer">NVD record</a></p>
+          <p class="summary">SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operations with __proto__ paths to bypass auth…</p>
+          <dl>
+            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
+            <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
@@ -2909,7 +3044,7 @@
           </dl>
         </article>
 
-        <article class="card" data-search="cve-2026-156317 floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in lambda hot-reload that allows unauthenticated attackers to access the docker host filesystem. attackers can call createfunction or updatefunctioncode with code.s3bucket set to hot-reload and an absolute host path in code.s3key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.">
+        <article class="card" data-search="cve-2026-156317 floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in lambda hot-reload that allows unauthenticated attackers to access the docker host filesystem. attackers can call createfunction or updatefunctioncode with code.s3bucket set to hot-reload and an absolute host path in code.s3key to bind-mount it at /var/task, reading host files and, in versions before 2.2.0, also writing them.">
           <div class="headline"><h2>CVE-2026-156317</h2><span class="pill">CRITICAL · 9.3</span></div>
           <p class="meta">Published 2026-12-21 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156317" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to…</p>
@@ -9244,13 +9379,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145393" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">A validation issue was addressed with improved input sanitization. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A remote user may cause an unexpected app termination or arbitrary code execution.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9259,13 +9394,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145390" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An integer overflow was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9274,13 +9409,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145389" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &gt;= 15.0, &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9289,13 +9424,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145379" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &gt;= 15.0, &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9304,13 +9439,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145378" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &gt;= 15.0, &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9319,13 +9454,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145376" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An integer overflow was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9394,13 +9529,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132533" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">A stack overflow was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9439,13 +9574,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132491" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Connecting to a malicious NFS server may lead to kernel memory corruption.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &gt;= 15.0, &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9529,13 +9664,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132325" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9544,13 +9679,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132322" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9559,13 +9694,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132318" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An integer overflow was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3. A remote attacker may be able to cause unexpected application termination or heap corruption.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9574,13 +9709,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132312" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9589,13 +9724,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132292" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An out-of-bounds write issue was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A remote attacker may be able to cause unexpected system termination.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9634,13 +9769,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-113988" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">A use after free issue was addressed with improved memory management. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9664,13 +9799,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-113925" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">A type confusion issue was addressed with improved checks. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker on the local network may cause an unexpected app termination.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:ipados: &lt; 26.7.4</li><li>apple:ipados: &gt;= 27.0, &lt; 27.3</li><li>apple:iphone_os: &lt; 27.3</li><li>apple:macos: &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: High; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150141" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150142" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
@@ -9694,13 +9829,13 @@
           <p class="meta">Published 2026-12-14 UTC · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-113891" target="_blank" rel="noopener noreferrer">NVD record</a></p>
           <p class="summary">An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker on the local network may be able to cause unexpected system termination or corrupt process memory.</p>
           <dl>
-            <div><dt>Affected versions</dt><dd>Not specified in NVD CPE data</dd></div>
+            <div><dt>Affected versions</dt><dd><ul><li>apple:macos: &gt;= 15.0, &lt; 15.8.4</li><li>apple:macos: &gt;= 26.0, &lt; 26.7.4</li><li>apple:macos: &gt;= 27.0, &lt; 27.3</li></ul></dd></div>
             <div><dt>Affected Server APIs (SAPIs)</dt><dd>Not applicable or not specified (SAPI is a PHP-specific concept)</dd></div>
             <div><dt>Advisory IDs</dt><dd>No advisory ID identified</dd></div>
             <div><dt>Attack Vector</dt><dd>Network</dd></div>
             <div><dt>Potential Impact (CVSS)</dt><dd>Confidentiality: None; Integrity: High; Availability: High</dd></div>
             <div><dt>Solution</dt><dd>No confirmed fixed version was provided in structured NVD data. Consult the vendor advisory for a patch or mitigation.</dd></div>
-            <div><dt>Advisory references</dt><dd>No tagged advisory links in NVD</dd></div>
+            <div><dt>Advisory references</dt><dd><ul><li><a href="https://support.apple.com/en-us/150143" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150144" target="_blank" rel="noopener noreferrer">support.apple.com</a></li><li><a href="https://support.apple.com/en-us/150145" target="_blank" rel="noopener noreferrer">support.apple.com</a></li></ul></dd></div>
           </dl>
         </article>
 
